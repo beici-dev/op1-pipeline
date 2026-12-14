@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "研究设计：搜索空间、样本量与四种估计协议",
+    "locale": "zh-CN",
+    "output": "method.html",
+    "quality_profile": "showcase"
+  },
+  "components": [
+    { "id": "data", "type": "database", "label": "模拟数据", "sublabel": "d = 200 · 20 个种子 · 平衡两类", "pos": [40, 110], "size": [170, 78] },
+    { "id": "truth", "type": "database", "label": "评估真值", "sublabel": "20,000 个独立样本上的准确率", "pos": [40, 290], "size": [170, 78] },
+    { "id": "grid", "type": "backend", "label": "搜索空间 G", "sublabel": "G = 1, 5, 20, 100", "pos": [300, 50], "size": [180, 72], "tag": "L2 逻辑回归" },
+    { "id": "n", "type": "backend", "label": "样本量 n", "sublabel": "n = 100, 300, 1000, 3000", "pos": [300, 190], "size": [180, 72] },
+    { "id": "protocols", "type": "backend", "label": "四种估计协议", "sublabel": "平铺 · 嵌套 · 重复 · 留出", "pos": [300, 330], "size": [180, 78], "tag": "5 折 / 3 内折 / 5 次重复" },
+    { "id": "estimate", "type": "security", "label": "CV 估计", "sublabel": "选优与打分在同一批数据上", "pos": [590, 120], "size": [190, 78], "tag": "乐观偏差的来源" },
+    { "id": "bias", "type": "security", "label": "偏差", "sublabel": "估计准确率 − 独立样本真值", "pos": [590, 320], "size": [190, 78], "tag": "按种子聚合" },
+    { "id": "output", "type": "backend", "label": "产出", "sublabel": "800 个任务 · 293,080 次模型拟合", "pos": [880, 190], "size": [220, 100], "tag": "偏差曲线 + 报告规范" }
+  ],
+  "boundaries": [
+    { "kind": "region", "label": "选择在循环外：偏差的来源", "wraps": ["estimate", "bias"] }
+  ],
+  "connections": [
+    { "id": "data-grid", "from": "data", "to": "grid", "fromSide": "right", "toSide": "left" },
+    { "id": "data-n", "from": "data", "to": "n", "fromSide": "right", "toSide": "left", "variant": "dashed" },
+    { "id": "data-protocols", "from": "data", "to": "protocols", "fromSide": "right", "toSide": "left", "variant": "dashed" },
+    { "id": "grid-estimate", "from": "grid", "to": "estimate", "fromSide": "right", "toSide": "left" },
+    { "id": "n-estimate", "from": "n", "to": "estimate", "fromSide": "right", "toSide": "left" },
+    { "id": "protocols-estimate", "from": "protocols", "to": "estimate", "fromSide": "right", "toSide": "left", "variant": "dashed" },
+    { "id": "estimate-bias", "from": "estimate", "to": "bias", "label": "− 真值", "fromSide": "bottom", "toSide": "top" },
+    { "id": "truth-bias", "from": "truth", "to": "bias", "variant": "dashed" },
+    { "id": "bias-output", "from": "bias", "to": "output", "fromSide": "right", "toSide": "left" }
+  ]
+}
