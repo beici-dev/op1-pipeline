@@ -1,0 +1,15 @@
+Copyright 2026 beici-dev
+
+This work is licensed under the MIT License. See LICENSE.
+
+Third-party material
+--------------------
+
+The `.agents/skills/archify` and `.agents/skills/archify-pr` directories contain the
+Archify Agent Skill by tt-a1i, licensed under Apache-2.0. Their own LICENSE, NOTICE and
+third-party notices are kept inside those directories; they are not covered by the MIT
+licence above and copyright remains with their authors.
+
+The source data used by the example papers are public (BCGS/DataBC, USGS, PANGAEA,
+UCI, HydroRIVERS) and remain subject to their publishers' terms. Python and Node
+dependencies are not vendored.
