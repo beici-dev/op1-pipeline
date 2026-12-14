@@ -19,6 +19,15 @@ key 上按阶段分配 6 个模型（通义 / DeepSeek / Kimi / GLM）；稿件�
 
 论文正文在 `spec.md`，结果在 `results/*.csv`，阶段计划在 `plans/`，中间文档在 `docs/`。
 
+### 第二篇论文工程：`tectonics/`
+
+**《断裂构造对热液成矿流体汇聚与脉动排泄的控制：二维 Darcy 流的参数敏感性实验》**
+
+- 成稿：`tectonics/build/paper.docx`、`tectonics/build/paper.pdf`（16 页，5 表 5 图）
+- 闸门：`tectonics/build/paper.audit.json` → `PASS`，262 个数字全部溯源
+- 边界：单相、等温、不可压缩二维 Darcy 流；不含温度—化学—应力耦合与真实矿区观测（已在摘要、方法、局限与 README 写明）
+- 图像：`tectonics/code/figures.py` 生成 5 张 SciencePlots 图；`claimforge build` 用 pandoc 渲染真实表格、公式与图片
+
 ## 目录
 
 | 路径 | 内容 |
@@ -77,7 +86,7 @@ claimforge build spec.md -m manifest.json --allowlist allowlist.txt -o build
 
 - 已知限制：示例论文只在单一算法族（标准化 + L2 逻辑回归）上测量；模型路由与闸门是工程实现，不构成同行评审或独立复现。
 - `docs/peer_review.md`、`docs/third_party_review.md` 是流水线内的模型评审意见，不是外部审稿。
-- 发布：见 `CITATION.cff` 与 Zenodo 记录。
+- 发布：见 `CITATION.cff` 与 Zenodo 记录（当前版本 v0.1.1，DOI 10.5281/zenodo.25201024，concept DOI 10.5281/zenodo.25199110）。
 
 ## 许可
 
