@@ -22,28 +22,35 @@ import uuid
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 NAME = "op1"
-RECORD_ID = "25199111"
+RECORD_ID = "25201024"
 CONCEPT_DOI = "10.5281/zenodo.25199110"
-NEW_VERSION = "0.1.1"
-TAG = "v0.1.1"
+NEW_VERSION = "0.1.2"
+TAG = "v0.1.2"
 REPO_URL = "https://github.com/beici-dev/op1-pipeline"
 TITLE = "OP1: a 26-stage, multi-model research pipeline with a number-provenance gate"
 DESCRIPTION = (
     "A research pipeline that turns topic, literature, hypotheses, experiments and drafting into a "
     "26-stage state machine. Each stage is routed to one of six models on a single key, and the "
     "manuscript may only print numbers rendered by named slots from result files; a build with an "
-    "unbound decimal is rejected. The archive includes the example paper 'The price of leaving "
+    "unbound decimal is rejected. The archive includes two example papers: 'The price of leaving "
     "hyperparameter selection in the loop: cross-validation optimism as a function of search space "
-    "and sample size', its 800-run results (293,080 model fits), the 131/131 number audit, the router "
-    "smoke test, and the stage plans and reviews. Version 0.1.1 applies the de-AI revision to the "
-    "Chinese manuscript and adds the Archify research-design diagram."
+    "and sample size' (800-run results, 293,080 model fits, 131/131 number audit) and a second project "
+    "on fault-controlled hydrothermal fluid focusing and episodic discharge (2-D Darcy-flow "
+    "parameter-sensitivity experiment; 16 pages, 5 figures, 262/262 number audit), plus the router "
+    "smoke test, stage plans and reviews. Version 0.1.2 adds the tectonics paper project and lists it "
+    "in the README; the Archify skills under .agents/skills are third-party Apache-2.0 material "
+    "excluded from the MIT licence (see NOTICE)."
 )
 ZIP_NAME = "op1-pipeline.zip"
 ZIP_PATH = pathlib.Path(r"<local-path>")
-EXTRA_FILES = []
+EXTRA_FILES = [
+    ("paper.pdf", ROOT / "build" / "paper.pdf"),
+    ("tectonics-paper.pdf", ROOT / "tectonics" / "build" / "paper.pdf"),
+]
 STATE = pathlib.Path(r"<local-path>")
 API = "https://zenodo.org/api"
-TODAY = "2026-12-14"
+TODAY = "2026-12-15"
+LICENSE_ID = "mit-license"
 CURL = r"curl"
 PROXY = "http://127.0.0.1:8080"
 
@@ -167,6 +174,7 @@ def publish() -> None:
     meta.update({
         "title": TITLE,
         "description": DESCRIPTION,
+        "license": LICENSE_ID,
         "version": NEW_VERSION,
         "publication_date": TODAY,
         "related_identifiers": [{
