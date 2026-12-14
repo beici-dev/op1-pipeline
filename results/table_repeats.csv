@@ -1,0 +1,5 @@
+protocol,grid_size,n,repeats,mean_estimate,mean_truth,mean_bias,sd_bias,max_bias,min_bias,frac_gt_05,mean_fits,seconds,config
+repeated_cv,20,100,1,0.651,0.61581,0.03519,0.067793,0.16485,-0.0747,0.4,100.0,14.497909,repeated_cv_G20_n100_k1
+repeated_cv,20,100,2,0.659,0.61581,0.04319,0.058625,0.15985,-0.04795,0.4,200.0,28.836611,repeated_cv_G20_n100_k2
+repeated_cv,20,100,5,0.662,0.61581,0.04619,0.05989,0.17285,-0.0507,0.5,500.0,74.18439,repeated_cv_G20_n100_k5
+repeated_cv,20,100,10,0.65865,0.61581,0.04284,0.059187,0.17585,-0.0577,0.45,1000.0,155.775404,repeated_cv_G20_n100_k10

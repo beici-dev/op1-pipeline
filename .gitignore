@@ -1,0 +1,5 @@
+.env
+results/_llm_log.jsonl
+__pycache__/
+node_modules/
+.pytest_cache/
