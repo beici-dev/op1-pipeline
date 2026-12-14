@@ -10,7 +10,7 @@ key 上按阶段分配 6 个模型（通义 / DeepSeek / Kimi / GLM）；稿件�
 **《把超参数选择留在循环外的代价：交叉验证乐观偏差随搜索空间与样本规模的增长》**
 
 - 成稿：`build/paper.md`、`build/paper.docx`、`build/paper.pdf`
-- 闸门：`build/paper.audit.json` → `PASS`，145 个数字全部溯源、0 个未解释
+- 闸门：`build/paper.audit.json` → `PASS`，131 个数字全部溯源、0 个未解释
 - 实验：`results/run_meta.json` 记录 800 个任务、293,080 次模型拟合、1,091 秒
 - 三个发现：
   1. 平铺交叉验证的偏差随搜索空间单调上升：`n=100` 时从 `G=1` 的 −0.009 升到 `G=100` 的 0.039，网格每翻一倍平均增加 0.007（95% CI 0.002–0.012）。
