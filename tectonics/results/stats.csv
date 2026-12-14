@@ -1,0 +1,47 @@
+config,quantity,estimate,ci95_lo,ci95_hi,r2,p,n,note
+s1_logit_slope_dip60,logit(F) vs log10(R) slope per decade,2.2513606043683465,2.1488226777239876,2.3538985310127054,0.9997759530529132,0.00011202974887569719,4.0,"dip=60, R=10..10000"
+s1_parallel_channel,mean |F_num - F_parallel_channel|,0.017345076182650056,,,,,20.0,"analytic F = q/(1+q), q = R (w/W) sin(dip)"
+s1_parallel_channel_max,max |F_num - F_parallel_channel|,0.06445047489823041,,,,,20.0,
+s1_conservation,max |F_surf - F_base| over 20 steady runs,1.1601830607332886e-13,,,,,20.0,
+s1_mass_balance,max relative mass-balance error,1.6081166572219305e-12,,,,,20.0,
+s1_dip_ratio_R10,F(90 deg)/F(30 deg),2.209357858106241,,,,,,R=10
+s1_dip_ratio_R100,F(90 deg)/F(30 deg),1.6017344828274365,,,,,,R=100
+s1_dip_ratio_R1000,F(90 deg)/F(30 deg),1.0815225311579306,,,,,,R=1000
+s1_dip_ratio_R10000,F(90 deg)/F(30 deg),1.0084382832787384,,,,,,R=10000
+s2_lens_mid_gain,F_mid(dilational_lens) / F_mid(through_w300),1.2311479601416482,,,,,,
+s2_width_gain_1000_vs_300,F_surf(through_w1000) / F_surf(through_w300),1.4345716723240405,,,,,,
+s2_width_gain_100_vs_300,F_surf(through_w100) / F_surf(through_w300),0.08674765147838516,,,,,,
+s2_blind_peak_ratio_2000,q_peak(blind_tip2000) / q_peak(through_w300),0.02493071945608696,,,,,,
+s2_blind_peak_ratio_4000,q_peak(blind_tip4000) / q_peak(through_w300),0.016137173675594824,,,,,,
+s2_lens_peak_ratio,q_peak(dilational_lens) / q_peak(through_w300),1.146946533289776,,,,,,
+grid_rel_h25_vs_h100,(F(h25) - F(h100)) / F(h100),0.06925096027686538,,,,,,"R=100, dip=60"
+grid_rel_h25_vs_h50,(F(h25) - F(h50)) / F(h50),0.018344732977942944,,,,,,
+grid_peak_h25_vs_h100,(q_peak(h25) - q_peak(h100)) / q_peak(h100),0.42380096743133694,,,,,,
+s3_period_vs_Ss,slope d log10(period) / d log10(S_s),0.9981313002605012,0.9906092368423379,1.0056533636786644,0.9999996482235344,0.0003775839618299111,3.0,"Ss_low, base, Ss_high"
+s3_vol_vs_Ss,slope d log10(event_vol) / d log10(S_s),0.9982696814079306,0.9911022140768798,1.0054371487389813,0.9999996806963778,0.0003597344820371582,3.0,"Ss_low, base, Ss_high"
+s3_Ropen_high_over_base_period,period_mean_yr(Ropen_high) / period_mean_yr(base),0.6139637639692442,,,,,,Ropen_high vs base
+s3_Ropen_high_over_base_open_dur,open_dur_mean_yr(Ropen_high) / open_dur_mean_yr(base),0.04146079485254508,,,,,,Ropen_high vs base
+s3_Ropen_high_over_base_event_vol,event_vol_mean_m3_per_m(Ropen_high) / event_vol_mean_m3_per_m(base),0.4492882665625864,,,,,,Ropen_high vs base
+s3_Ropen_high_over_base_peak_flux,peak_flux_mean_mmyr(Ropen_high) / peak_flux_mean_mmyr(base),10.550013245135942,,,,,,Ropen_high vs base
+s3_q0_low_over_base_period,period_mean_yr(q0_low) / period_mean_yr(base),8.6928817113286,,,,,,q0_low vs base
+s3_q0_low_over_base_open_dur,open_dur_mean_yr(q0_low) / open_dur_mean_yr(base),0.9274973144959406,,,,,,q0_low vs base
+s3_q0_low_over_base_event_vol,event_vol_mean_m3_per_m(q0_low) / event_vol_mean_m3_per_m(base),0.9828915540493073,,,,,,q0_low vs base
+s3_q0_low_over_base_peak_flux,peak_flux_mean_mmyr(q0_low) / peak_flux_mean_mmyr(base),1.2938230210410124,,,,,,q0_low vs base
+s3_q0_high_over_base_period,period_mean_yr(q0_high) / period_mean_yr(base),0.5445728866312765,,,,,,q0_high vs base
+s3_q0_high_over_base_open_dur,open_dur_mean_yr(q0_high) / open_dur_mean_yr(base),1.4252819548611486,,,,,,q0_high vs base
+s3_q0_high_over_base_event_vol,event_vol_mean_m3_per_m(q0_high) / event_vol_mean_m3_per_m(base),1.3654428077301564,,,,,,q0_high vs base
+s3_q0_high_over_base_peak_flux,peak_flux_mean_mmyr(q0_high) / peak_flux_mean_mmyr(base),0.7651224810205377,,,,,,q0_high vs base
+s3_Ss_low_over_base_period,period_mean_yr(Ss_low) / period_mean_yr(base),0.30102545722976404,,,,,,Ss_low vs base
+s3_Ss_low_over_base_open_dur,open_dur_mean_yr(Ss_low) / open_dur_mean_yr(base),0.3010204081591168,,,,,,Ss_low vs base
+s3_Ss_low_over_base_event_vol,event_vol_mean_m3_per_m(Ss_low) / event_vol_mean_m3_per_m(base),0.3009588150905704,,,,,,Ss_low vs base
+s3_Ss_low_over_base_peak_flux,peak_flux_mean_mmyr(Ss_low) / peak_flux_mean_mmyr(base),0.8629493749468087,,,,,,Ss_low vs base
+s3_Ss_high_over_base_period,period_mean_yr(Ss_high) / period_mean_yr(base),2.9974376942609324,,,,,,Ss_high vs base
+s3_Ss_high_over_base_open_dur,open_dur_mean_yr(Ss_high) / open_dur_mean_yr(base),2.997516111871107,,,,,,Ss_high vs base
+s3_Ss_high_over_base_event_vol,event_vol_mean_m3_per_m(Ss_high) / event_vol_mean_m3_per_m(base),2.9977240487433474,,,,,,Ss_high vs base
+s3_Ss_high_over_base_peak_flux,peak_flux_mean_mmyr(Ss_high) / peak_flux_mean_mmyr(base),1.1646973283729056,,,,,,Ss_high vs base
+s3_base_open_frac,open_dur/period (base),0.07968289460344229,,,,,,
+s3_Rcrit_open,R_open at which steady flowing overpressure equals p_close (5 MPa),153.44789415090833,,,,,,log-log interpolation between R=100 and R=300
+s3_total_steps,total implicit time steps integrated in S3,946337.0,,,,,,6 cyclic schemes + Ropen_low
+s3_wall_seconds_sum,sum of wall_seconds over the 6 cyclic schemes,727.0313060283661,,,,,,
+s3_base_period_drift,(period(26) - period(19)) / period(19),-0.005460983824586315,,,,,,
+s3_base_vol_drift,(vol(26) - vol(19)) / vol(19),0.020326447990758424,,,,,,

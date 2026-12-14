@@ -1,0 +1,14 @@
+{
+  "verdict": "PASS",
+  "manuscript": "spec.md",
+  "numbers": {
+    "checked": 2,
+    "unexplained": 0
+  },
+  "claims": {
+    "checks": 4,
+    "triggered": 0
+  },
+  "issues": [],
+  "at": "2026-12-14T16:48:23Z"
+}

@@ -1,0 +1,7 @@
+numpy>=1.26
+scipy>=1.10
+pandas>=2.0
+matplotlib>=3.8
+scienceplots>=2.2
+cmcrameri>=1.9
+python-docx>=1.0
