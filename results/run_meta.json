@@ -1,0 +1,17 @@
+{
+  "script": "code/cv_bias_study.py",
+  "python": "3.11.9",
+  "numpy": "2.4.6",
+  "pandas": "3.1.2",
+  "scikit_learn": "1.9.1",
+  "platform": "Windows-10-10.0.22000-SP0",
+  "folds": 5,
+  "inner_folds": 3,
+  "repeats": 5,
+  "n_test": 20000,
+  "smoke": false,
+  "tasks": 800,
+  "rows": 800,
+  "total_model_fits": 293080,
+  "wall_seconds": 1091.0
+}
