@@ -1,0 +1,21 @@
+{
+  "W_m": 14000.0,
+  "D_m": 8000.0,
+  "h_m": 100.0,
+  "nx": 140,
+  "nz": 80,
+  "mu_Pa_s": 0.0002,
+  "k_bg_m2": 1e-18,
+  "seconds_per_year": 31557600.0,
+  "python_version": "3.11",
+  "numpy_version": "2.4.6",
+  "scipy_version": "1.17.1",
+  "n_s1": 20,
+  "s1_solves": 20,
+  "n_s2": 7,
+  "n_s3_cycles": 156,
+  "n_s3_scenarios": 7,
+  "s3_cycles_per_scenario": 26,
+  "s3_summary_from": 19,
+  "n_flow": 4
+}

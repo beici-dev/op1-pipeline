@@ -1,0 +1,1940 @@
+{
+  "verdict": "PASS",
+  "numbers": {
+    "checked": 262,
+    "unexplained": 0
+  },
+  "claims": {
+    "checks": 4,
+    "triggered": 0
+  },
+  "issues": [],
+  "slots": [
+    {
+      "name": "params.W_km",
+      "line": 7,
+      "rendered": "14"
+    },
+    {
+      "name": "params.D_km",
+      "line": 7,
+      "rendered": "8"
+    },
+    {
+      "name": "params.s3_cycles",
+      "line": 7,
+      "rendered": "26"
+    },
+    {
+      "name": "params.dip_deg",
+      "line": 9,
+      "rendered": "60"
+    },
+    {
+      "name": "params.R_s1_min",
+      "line": 9,
+      "rendered": "10"
+    },
+    {
+      "name": "table_s1.r10_dip60.F_surf",
+      "line": 9,
+      "rendered": "0.148"
+    },
+    {
+      "name": "params.R_s1_max",
+      "line": 9,
+      "rendered": "10000"
+    },
+    {
+      "name": "table_s1.r10000_dip60.F_surf",
+      "line": 9,
+      "rendered": "0.993"
+    },
+    {
+      "name": "stats.s1_logit_slope_dip60.estimate",
+      "line": 9,
+      "rendered": "2.25"
+    },
+    {
+      "name": "params.dip_min",
+      "line": 9,
+      "rendered": "30"
+    },
+    {
+      "name": "params.dip_max",
+      "line": 9,
+      "rendered": "90"
+    },
+    {
+      "name": "table_s2.through_w300.F_surf",
+      "line": 9,
+      "rendered": "0.601"
+    },
+    {
+      "name": "table_s2.through_w300.q_peak_mmyr",
+      "line": 9,
+      "rendered": "33.0"
+    },
+    {
+      "name": "params.tip_shallow_m",
+      "line": 9,
+      "rendered": "2000"
+    },
+    {
+      "name": "table_s2.blind_tip2000.q_peak_mmyr",
+      "line": 9,
+      "rendered": "0.82"
+    },
+    {
+      "name": "table_s2.through_w300.W50_km",
+      "line": 9,
+      "rendered": "0.3"
+    },
+    {
+      "name": "table_s2.blind_tip2000.W50_km",
+      "line": 9,
+      "rendered": "5.8"
+    },
+    {
+      "name": "table_s2.through_w300.F_mid",
+      "line": 9,
+      "rendered": "0.597"
+    },
+    {
+      "name": "table_s2.dilational_lens.F_mid",
+      "line": 9,
+      "rendered": "0.735"
+    },
+    {
+      "name": "table_s3.base.period_mean_yr",
+      "line": 9,
+      "rendered": "1168"
+    },
+    {
+      "name": "table_s3.base.open_dur_mean_yr",
+      "line": 9,
+      "rendered": "93"
+    },
+    {
+      "name": "table_s3.base.event_vol_mean_m3_per_m",
+      "line": 9,
+      "rendered": "3737"
+    },
+    {
+      "name": "table_s3.base.pulse_share_mean",
+      "line": 9,
+      "rendered": "0.46"
+    },
+    {
+      "name": "stats.s3_period_vs_ss.estimate",
+      "line": 9,
+      "rendered": "1.00"
+    },
+    {
+      "name": "stats.s3_rcrit_open.estimate",
+      "line": 9,
+      "rendered": "153"
+    },
+    {
+      "name": "params.W_km",
+      "line": 51,
+      "rendered": "14"
+    },
+    {
+      "name": "params.D_km",
+      "line": 51,
+      "rendered": "8"
+    },
+    {
+      "name": "params.h_m",
+      "line": 51,
+      "rendered": "100"
+    },
+    {
+      "name": "params.nx",
+      "line": 51,
+      "rendered": "140"
+    },
+    {
+      "name": "params.nz",
+      "line": 51,
+      "rendered": "80"
+    },
+    {
+      "name": "params.dP_mpa",
+      "line": 51,
+      "rendered": "20"
+    },
+    {
+      "name": "params.R_seal",
+      "line": 53,
+      "rendered": "0.01"
+    },
+    {
+      "name": "params.R_open",
+      "line": 53,
+      "rendered": "1000"
+    },
+    {
+      "name": "params.monitor_depth_m",
+      "line": 53,
+      "rendered": "1000"
+    },
+    {
+      "name": "params.p_fail_mpa",
+      "line": 53,
+      "rendered": "15"
+    },
+    {
+      "name": "params.p_close_mpa",
+      "line": 53,
+      "rendered": "5"
+    },
+    {
+      "name": "params.W_km",
+      "line": 59,
+      "rendered": "14"
+    },
+    {
+      "name": "params.D_km",
+      "line": 60,
+      "rendered": "8"
+    },
+    {
+      "name": "params.h_m",
+      "line": 61,
+      "rendered": "100"
+    },
+    {
+      "name": "params.dP_mpa",
+      "line": 64,
+      "rendered": "20"
+    },
+    {
+      "name": "params.q0_mmyr",
+      "line": 65,
+      "rendered": "0.5"
+    },
+    {
+      "name": "params.q0_low_mmyr",
+      "line": 65,
+      "rendered": "0.25"
+    },
+    {
+      "name": "params.q0_mmyr",
+      "line": 65,
+      "rendered": "0.5"
+    },
+    {
+      "name": "params.q0_high_mmyr",
+      "line": 65,
+      "rendered": "1.0"
+    },
+    {
+      "name": "params.fault_width_m",
+      "line": 67,
+      "rendered": "300"
+    },
+    {
+      "name": "params.dip_deg",
+      "line": 68,
+      "rendered": "60"
+    },
+    {
+      "name": "params.R_seal",
+      "line": 70,
+      "rendered": "0.01"
+    },
+    {
+      "name": "params.R_open",
+      "line": 71,
+      "rendered": "1000"
+    },
+    {
+      "name": "params.p_fail_mpa",
+      "line": 72,
+      "rendered": "15"
+    },
+    {
+      "name": "params.p_close_mpa",
+      "line": 73,
+      "rendered": "5"
+    },
+    {
+      "name": "params.lens_a_m",
+      "line": 74,
+      "rendered": "1500"
+    },
+    {
+      "name": "params.lens_b_m",
+      "line": 74,
+      "rendered": "750"
+    },
+    {
+      "name": "params.s3_summary_from",
+      "line": 83,
+      "rendered": "19"
+    },
+    {
+      "name": "params.s3_cycles",
+      "line": 83,
+      "rendered": "26"
+    },
+    {
+      "name": "params.q0_low_mmyr",
+      "line": 87,
+      "rendered": "0.25"
+    },
+    {
+      "name": "params.q0_mmyr",
+      "line": 87,
+      "rendered": "0.5"
+    },
+    {
+      "name": "params.q0_high_mmyr",
+      "line": 87,
+      "rendered": "1.0"
+    },
+    {
+      "name": "params.s3_cycles",
+      "line": 87,
+      "rendered": "26"
+    },
+    {
+      "name": "params.dt_seal_yr",
+      "line": 91,
+      "rendered": "2"
+    },
+    {
+      "name": "params.dt_open_yr",
+      "line": 91,
+      "rendered": "0.05"
+    },
+    {
+      "name": "stats.s1_mass_balance.estimate",
+      "line": 91,
+      "rendered": "1.6e-12"
+    },
+    {
+      "name": "stats.s1_conservation.estimate",
+      "line": 91,
+      "rendered": "1.2e-13"
+    },
+    {
+      "name": "stats.s1_parallel_channel.estimate",
+      "line": 91,
+      "rendered": "0.017"
+    },
+    {
+      "name": "stats.s1_parallel_channel_max.estimate",
+      "line": 91,
+      "rendered": "0.064"
+    },
+    {
+      "name": "table_s1.r10_dip30.F_surf",
+      "line": 101,
+      "rendered": "0.103"
+    },
+    {
+      "name": "table_s1.r10_dip45.F_surf",
+      "line": 101,
+      "rendered": "0.153"
+    },
+    {
+      "name": "table_s1.r10_dip60.F_surf",
+      "line": 101,
+      "rendered": "0.148"
+    },
+    {
+      "name": "table_s1.r10_dip75.F_surf",
+      "line": 101,
+      "rendered": "0.163"
+    },
+    {
+      "name": "table_s1.r10_dip90.F_surf",
+      "line": 101,
+      "rendered": "0.227"
+    },
+    {
+      "name": "table_s1.r100_dip30.F_surf",
+      "line": 102,
+      "rendered": "0.466"
+    },
+    {
+      "name": "table_s1.r100_dip45.F_surf",
+      "line": 102,
+      "rendered": "0.603"
+    },
+    {
+      "name": "table_s1.r100_dip60.F_surf",
+      "line": 102,
+      "rendered": "0.601"
+    },
+    {
+      "name": "table_s1.r100_dip75.F_surf",
+      "line": 102,
+      "rendered": "0.646"
+    },
+    {
+      "name": "table_s1.r100_dip90.F_surf",
+      "line": 102,
+      "rendered": "0.746"
+    },
+    {
+      "name": "table_s1.r1000_dip30.F_surf",
+      "line": 103,
+      "rendered": "0.894"
+    },
+    {
+      "name": "table_s1.r1000_dip45.F_surf",
+      "line": 103,
+      "rendered": "0.937"
+    },
+    {
+      "name": "table_s1.r1000_dip60.F_surf",
+      "line": 103,
+      "rendered": "0.937"
+    },
+    {
+      "name": "table_s1.r1000_dip75.F_surf",
+      "line": 103,
+      "rendered": "0.948"
+    },
+    {
+      "name": "table_s1.r1000_dip90.F_surf",
+      "line": 103,
+      "rendered": "0.967"
+    },
+    {
+      "name": "table_s1.r10000_dip30.F_surf",
+      "line": 104,
+      "rendered": "0.988"
+    },
+    {
+      "name": "table_s1.r10000_dip45.F_surf",
+      "line": 104,
+      "rendered": "0.993"
+    },
+    {
+      "name": "table_s1.r10000_dip60.F_surf",
+      "line": 104,
+      "rendered": "0.993"
+    },
+    {
+      "name": "table_s1.r10000_dip75.F_surf",
+      "line": 104,
+      "rendered": "0.994"
+    },
+    {
+      "name": "table_s1.r10000_dip90.F_surf",
+      "line": 104,
+      "rendered": "0.997"
+    },
+    {
+      "name": "table_s1.r10_dip60.F_surf",
+      "line": 106,
+      "rendered": "0.148"
+    },
+    {
+      "name": "table_s1.r100_dip60.F_surf",
+      "line": 106,
+      "rendered": "0.601"
+    },
+    {
+      "name": "table_s1.r1000_dip60.F_surf",
+      "line": 106,
+      "rendered": "0.937"
+    },
+    {
+      "name": "table_s1.r10000_dip60.F_surf",
+      "line": 106,
+      "rendered": "0.993"
+    },
+    {
+      "name": "table_s1.r10_dip60.q_avg_mmyr",
+      "line": 106,
+      "rendered": "0.45"
+    },
+    {
+      "name": "table_s1.r10000_dip60.q_avg_mmyr",
+      "line": 106,
+      "rendered": "57.0"
+    },
+    {
+      "name": "table_s1.r10_dip60.q_peak_mmyr",
+      "line": 106,
+      "rendered": "3.51"
+    },
+    {
+      "name": "table_s1.r10000_dip60.q_peak_mmyr",
+      "line": 106,
+      "rendered": "3268"
+    },
+    {
+      "name": "table_s2.homogeneous.q_avg_mmyr",
+      "line": 106,
+      "rendered": "0.394"
+    },
+    {
+      "name": "table_s1.r100_dip60.F_surf",
+      "line": 106,
+      "rendered": "0.60"
+    },
+    {
+      "name": "stats.s1_logit_slope_dip60.estimate",
+      "line": 108,
+      "rendered": "2.25"
+    },
+    {
+      "name": "stats.s1_logit_slope_dip60.ci95_lo",
+      "line": 108,
+      "rendered": "2.15"
+    },
+    {
+      "name": "stats.s1_logit_slope_dip60.ci95_hi",
+      "line": 108,
+      "rendered": "2.35"
+    },
+    {
+      "name": "stats.s1_logit_slope_dip60.r2",
+      "line": 108,
+      "rendered": "1.000"
+    },
+    {
+      "name": "stats.s1_parallel_channel.estimate",
+      "line": 108,
+      "rendered": "0.017"
+    },
+    {
+      "name": "stats.s1_parallel_channel_max.estimate",
+      "line": 108,
+      "rendered": "0.064"
+    },
+    {
+      "name": "stats.s1_dip_ratio_r10.estimate",
+      "line": 110,
+      "rendered": "2.21"
+    },
+    {
+      "name": "stats.s1_dip_ratio_r100.estimate",
+      "line": 110,
+      "rendered": "1.60"
+    },
+    {
+      "name": "stats.s1_dip_ratio_r1000.estimate",
+      "line": 110,
+      "rendered": "1.08"
+    },
+    {
+      "name": "stats.s1_dip_ratio_r10000.estimate",
+      "line": 110,
+      "rendered": "1.01"
+    },
+    {
+      "name": "table_s2.homogeneous.F_surf",
+      "line": 120,
+      "rendered": "0.029"
+    },
+    {
+      "name": "table_s2.homogeneous.F_mid",
+      "line": 120,
+      "rendered": "0.029"
+    },
+    {
+      "name": "table_s2.homogeneous.q_peak_mmyr",
+      "line": 120,
+      "rendered": "0.39"
+    },
+    {
+      "name": "table_s2.homogeneous.q_avg_mmyr",
+      "line": 120,
+      "rendered": "0.39"
+    },
+    {
+      "name": "table_s2.homogeneous.W50_km",
+      "line": 120,
+      "rendered": "7.0"
+    },
+    {
+      "name": "table_s2.through_w100.F_surf",
+      "line": 121,
+      "rendered": "0.052"
+    },
+    {
+      "name": "table_s2.through_w100.F_mid",
+      "line": 121,
+      "rendered": "0.036"
+    },
+    {
+      "name": "table_s2.through_w100.q_peak_mmyr",
+      "line": 121,
+      "rendered": "2.97"
+    },
+    {
+      "name": "table_s2.through_w100.q_avg_mmyr",
+      "line": 121,
+      "rendered": "0.41"
+    },
+    {
+      "name": "table_s2.through_w100.W50_km",
+      "line": 121,
+      "rendered": "6.6"
+    },
+    {
+      "name": "table_s2.through_w300.F_surf",
+      "line": 122,
+      "rendered": "0.601"
+    },
+    {
+      "name": "table_s2.through_w300.F_mid",
+      "line": 122,
+      "rendered": "0.597"
+    },
+    {
+      "name": "table_s2.through_w300.q_peak_mmyr",
+      "line": 122,
+      "rendered": "33.0"
+    },
+    {
+      "name": "table_s2.through_w300.q_avg_mmyr",
+      "line": 122,
+      "rendered": "0.96"
+    },
+    {
+      "name": "table_s2.through_w300.W50_km",
+      "line": 122,
+      "rendered": "0.3"
+    },
+    {
+      "name": "table_s2.through_w1000.F_surf",
+      "line": 123,
+      "rendered": "0.862"
+    },
+    {
+      "name": "table_s2.through_w1000.F_mid",
+      "line": 123,
+      "rendered": "0.863"
+    },
+    {
+      "name": "table_s2.through_w1000.q_peak_mmyr",
+      "line": 123,
+      "rendered": "49.6"
+    },
+    {
+      "name": "table_s2.through_w1000.q_avg_mmyr",
+      "line": 123,
+      "rendered": "2.70"
+    },
+    {
+      "name": "table_s2.through_w1000.W50_km",
+      "line": 123,
+      "rendered": "0.5"
+    },
+    {
+      "name": "table_s2.blind_tip2000.F_mid",
+      "line": 124,
+      "rendered": "0.412"
+    },
+    {
+      "name": "table_s2.blind_tip2000.q_peak_mmyr",
+      "line": 124,
+      "rendered": "0.82"
+    },
+    {
+      "name": "table_s2.blind_tip2000.q_avg_mmyr",
+      "line": 124,
+      "rendered": "0.58"
+    },
+    {
+      "name": "table_s2.blind_tip2000.W50_km",
+      "line": 124,
+      "rendered": "5.8"
+    },
+    {
+      "name": "table_s2.blind_tip4000.F_mid",
+      "line": 125,
+      "rendered": "0.088"
+    },
+    {
+      "name": "table_s2.blind_tip4000.q_peak_mmyr",
+      "line": 125,
+      "rendered": "0.53"
+    },
+    {
+      "name": "table_s2.blind_tip4000.q_avg_mmyr",
+      "line": 125,
+      "rendered": "0.48"
+    },
+    {
+      "name": "table_s2.blind_tip4000.W50_km",
+      "line": 125,
+      "rendered": "6.6"
+    },
+    {
+      "name": "table_s2.dilational_lens.F_surf",
+      "line": 126,
+      "rendered": "0.620"
+    },
+    {
+      "name": "table_s2.dilational_lens.F_mid",
+      "line": 126,
+      "rendered": "0.735"
+    },
+    {
+      "name": "table_s2.dilational_lens.q_peak_mmyr",
+      "line": 126,
+      "rendered": "37.9"
+    },
+    {
+      "name": "table_s2.dilational_lens.q_avg_mmyr",
+      "line": 126,
+      "rendered": "1.07"
+    },
+    {
+      "name": "table_s2.dilational_lens.W50_km",
+      "line": 126,
+      "rendered": "0.3"
+    },
+    {
+      "name": "table_s2.homogeneous.q_avg_mmyr",
+      "line": 128,
+      "rendered": "0.39"
+    },
+    {
+      "name": "table_s2.homogeneous.W50_km",
+      "line": 128,
+      "rendered": "7.0"
+    },
+    {
+      "name": "table_s2.homogeneous.F_surf",
+      "line": 128,
+      "rendered": "0.029"
+    },
+    {
+      "name": "table_s2.through_w100.F_surf",
+      "line": 128,
+      "rendered": "0.052"
+    },
+    {
+      "name": "table_s2.through_w300.F_surf",
+      "line": 128,
+      "rendered": "0.601"
+    },
+    {
+      "name": "table_s2.through_w1000.F_surf",
+      "line": 128,
+      "rendered": "0.862"
+    },
+    {
+      "name": "stats.s2_width_gain_100_vs_300.estimate",
+      "line": 128,
+      "rendered": "0.09"
+    },
+    {
+      "name": "stats.s2_width_gain_1000_vs_300.estimate",
+      "line": 128,
+      "rendered": "1.43"
+    },
+    {
+      "name": "table_s2.through_w100.q_peak_mmyr",
+      "line": 128,
+      "rendered": "2.97"
+    },
+    {
+      "name": "table_s2.through_w1000.q_peak_mmyr",
+      "line": 128,
+      "rendered": "49.6"
+    },
+    {
+      "name": "table_s2.through_w100.W50_km",
+      "line": 128,
+      "rendered": "6.6"
+    },
+    {
+      "name": "table_s2.through_w300.W50_km",
+      "line": 128,
+      "rendered": "0.3"
+    },
+    {
+      "name": "table_s2.through_w100.F_surf",
+      "line": 128,
+      "rendered": "0.052"
+    },
+    {
+      "name": "table_s2.homogeneous.W50_km",
+      "line": 128,
+      "rendered": "7.0"
+    },
+    {
+      "name": "params.tip_shallow_m",
+      "line": 130,
+      "rendered": "2000"
+    },
+    {
+      "name": "table_s2.blind_tip2000.F_base",
+      "line": 130,
+      "rendered": "0.523"
+    },
+    {
+      "name": "table_s2.blind_tip2000.F_mid",
+      "line": 130,
+      "rendered": "0.412"
+    },
+    {
+      "name": "table_s2.through_w300.F_mid",
+      "line": 130,
+      "rendered": "0.597"
+    },
+    {
+      "name": "table_s2.blind_tip2000.q_peak_mmyr",
+      "line": 130,
+      "rendered": "0.82"
+    },
+    {
+      "name": "table_s2.through_w300.q_peak_mmyr",
+      "line": 130,
+      "rendered": "33.0"
+    },
+    {
+      "name": "stats.s2_blind_peak_ratio_2000.estimate",
+      "line": 130,
+      "rendered": "0.025"
+    },
+    {
+      "name": "table_s2.blind_tip2000.W50_km",
+      "line": 130,
+      "rendered": "5.8"
+    },
+    {
+      "name": "params.tip_deep_m",
+      "line": 130,
+      "rendered": "4000"
+    },
+    {
+      "name": "table_s2.blind_tip4000.F_mid",
+      "line": 130,
+      "rendered": "0.088"
+    },
+    {
+      "name": "table_s2.blind_tip4000.q_peak_mmyr",
+      "line": 130,
+      "rendered": "0.53"
+    },
+    {
+      "name": "table_s2.blind_tip4000.W50_km",
+      "line": 130,
+      "rendered": "6.6"
+    },
+    {
+      "name": "params.lens_a_m",
+      "line": 132,
+      "rendered": "1500"
+    },
+    {
+      "name": "params.lens_b_m",
+      "line": 132,
+      "rendered": "750"
+    },
+    {
+      "name": "table_s2.through_w300.F_mid",
+      "line": 132,
+      "rendered": "0.597"
+    },
+    {
+      "name": "table_s2.dilational_lens.F_mid",
+      "line": 132,
+      "rendered": "0.735"
+    },
+    {
+      "name": "stats.s2_lens_mid_gain.estimate",
+      "line": 132,
+      "rendered": "1.23"
+    },
+    {
+      "name": "table_s2.dilational_lens.E_mid",
+      "line": 132,
+      "rendered": "3.43"
+    },
+    {
+      "name": "table_s2.through_w300.F_surf",
+      "line": 132,
+      "rendered": "0.601"
+    },
+    {
+      "name": "table_s2.dilational_lens.F_surf",
+      "line": 132,
+      "rendered": "0.620"
+    },
+    {
+      "name": "table_s2.through_w300.q_peak_mmyr",
+      "line": 132,
+      "rendered": "33.0"
+    },
+    {
+      "name": "table_s2.dilational_lens.q_peak_mmyr",
+      "line": 132,
+      "rendered": "37.9"
+    },
+    {
+      "name": "table_s2.through_w300.q_avg_mmyr",
+      "line": 132,
+      "rendered": "0.96"
+    },
+    {
+      "name": "table_s2.dilational_lens.q_avg_mmyr",
+      "line": 132,
+      "rendered": "1.07"
+    },
+    {
+      "name": "stats.s2_lens_mid_gain.estimate",
+      "line": 132,
+      "rendered": "1.23"
+    },
+    {
+      "name": "params.s3_summary_from",
+      "line": 138,
+      "rendered": "19"
+    },
+    {
+      "name": "params.s3_cycles",
+      "line": 138,
+      "rendered": "26"
+    },
+    {
+      "name": "table_s3.base.q0_mmyr",
+      "line": 142,
+      "rendered": "0.5"
+    },
+    {
+      "name": "table_s3.base.period_mean_yr",
+      "line": 142,
+      "rendered": "1168"
+    },
+    {
+      "name": "table_s3.base.period_sd_yr",
+      "line": 142,
+      "rendered": "2.4"
+    },
+    {
+      "name": "table_s3.base.open_dur_mean_yr",
+      "line": 142,
+      "rendered": "93.1"
+    },
+    {
+      "name": "table_s3.base.event_vol_mean_m3_per_m",
+      "line": 142,
+      "rendered": "3737"
+    },
+    {
+      "name": "table_s3.base.peak_flux_mean_mmyr",
+      "line": 142,
+      "rendered": "352"
+    },
+    {
+      "name": "table_s3.base.pulse_share_mean",
+      "line": 142,
+      "rendered": "0.46"
+    },
+    {
+      "name": "table_s3.ss_low.q0_mmyr",
+      "line": 143,
+      "rendered": "0.5"
+    },
+    {
+      "name": "table_s3.ss_low.period_mean_yr",
+      "line": 143,
+      "rendered": "352"
+    },
+    {
+      "name": "table_s3.ss_low.period_sd_yr",
+      "line": 143,
+      "rendered": "1.1"
+    },
+    {
+      "name": "table_s3.ss_low.open_dur_mean_yr",
+      "line": 143,
+      "rendered": "28.0"
+    },
+    {
+      "name": "table_s3.ss_low.event_vol_mean_m3_per_m",
+      "line": 143,
+      "rendered": "1125"
+    },
+    {
+      "name": "table_s3.ss_low.peak_flux_mean_mmyr",
+      "line": 143,
+      "rendered": "303"
+    },
+    {
+      "name": "table_s3.ss_low.pulse_share_mean",
+      "line": 143,
+      "rendered": "0.46"
+    },
+    {
+      "name": "table_s3.ss_high.q0_mmyr",
+      "line": 144,
+      "rendered": "0.5"
+    },
+    {
+      "name": "table_s3.ss_high.period_mean_yr",
+      "line": 144,
+      "rendered": "3502"
+    },
+    {
+      "name": "table_s3.ss_high.period_sd_yr",
+      "line": 144,
+      "rendered": "6.7"
+    },
+    {
+      "name": "table_s3.ss_high.open_dur_mean_yr",
+      "line": 144,
+      "rendered": "279"
+    },
+    {
+      "name": "table_s3.ss_high.event_vol_mean_m3_per_m",
+      "line": 144,
+      "rendered": "11201"
+    },
+    {
+      "name": "table_s3.ss_high.peak_flux_mean_mmyr",
+      "line": 144,
+      "rendered": "410"
+    },
+    {
+      "name": "table_s3.ss_high.pulse_share_mean",
+      "line": 144,
+      "rendered": "0.46"
+    },
+    {
+      "name": "table_s3.ropen_high.q0_mmyr",
+      "line": 145,
+      "rendered": "0.5"
+    },
+    {
+      "name": "table_s3.ropen_high.period_mean_yr",
+      "line": 145,
+      "rendered": "717"
+    },
+    {
+      "name": "table_s3.ropen_high.period_sd_yr",
+      "line": 145,
+      "rendered": "8.2"
+    },
+    {
+      "name": "table_s3.ropen_high.open_dur_mean_yr",
+      "line": 145,
+      "rendered": "3.9"
+    },
+    {
+      "name": "table_s3.ropen_high.event_vol_mean_m3_per_m",
+      "line": 145,
+      "rendered": "1679"
+    },
+    {
+      "name": "table_s3.ropen_high.peak_flux_mean_mmyr",
+      "line": 145,
+      "rendered": "3710"
+    },
+    {
+      "name": "table_s3.ropen_high.pulse_share_mean",
+      "line": 145,
+      "rendered": "0.33"
+    },
+    {
+      "name": "table_s3.q0_low.q0_mmyr",
+      "line": 146,
+      "rendered": "0.25"
+    },
+    {
+      "name": "table_s3.q0_low.period_mean_yr",
+      "line": 146,
+      "rendered": "10157"
+    },
+    {
+      "name": "table_s3.q0_low.period_sd_yr",
+      "line": 146,
+      "rendered": "0.7"
+    },
+    {
+      "name": "table_s3.q0_low.open_dur_mean_yr",
+      "line": 146,
+      "rendered": "86.3"
+    },
+    {
+      "name": "table_s3.q0_low.event_vol_mean_m3_per_m",
+      "line": 146,
+      "rendered": "3673"
+    },
+    {
+      "name": "table_s3.q0_low.peak_flux_mean_mmyr",
+      "line": 146,
+      "rendered": "455"
+    },
+    {
+      "name": "table_s3.q0_low.pulse_share_mean",
+      "line": 146,
+      "rendered": "0.10"
+    },
+    {
+      "name": "table_s3.q0_high.q0_mmyr",
+      "line": 147,
+      "rendered": "1.0"
+    },
+    {
+      "name": "table_s3.q0_high.period_mean_yr",
+      "line": 147,
+      "rendered": "636"
+    },
+    {
+      "name": "table_s3.q0_high.period_sd_yr",
+      "line": 147,
+      "rendered": "1.5"
+    },
+    {
+      "name": "table_s3.q0_high.open_dur_mean_yr",
+      "line": 147,
+      "rendered": "133"
+    },
+    {
+      "name": "table_s3.q0_high.event_vol_mean_m3_per_m",
+      "line": 147,
+      "rendered": "5102"
+    },
+    {
+      "name": "table_s3.q0_high.peak_flux_mean_mmyr",
+      "line": 147,
+      "rendered": "269"
+    },
+    {
+      "name": "table_s3.q0_high.pulse_share_mean",
+      "line": 147,
+      "rendered": "0.57"
+    },
+    {
+      "name": "params.q0_mmyr",
+      "line": 149,
+      "rendered": "0.5"
+    },
+    {
+      "name": "params.monitor_depth_m",
+      "line": 149,
+      "rendered": "1000"
+    },
+    {
+      "name": "params.p_close_mpa",
+      "line": 149,
+      "rendered": "5"
+    },
+    {
+      "name": "params.p_fail_mpa",
+      "line": 149,
+      "rendered": "15"
+    },
+    {
+      "name": "table_s3.base.open_dur_mean_yr",
+      "line": 149,
+      "rendered": "93.1"
+    },
+    {
+      "name": "table_s3.base.period_mean_yr",
+      "line": 149,
+      "rendered": "1168"
+    },
+    {
+      "name": "table_s3.base.period_sd_yr",
+      "line": 149,
+      "rendered": "2.4"
+    },
+    {
+      "name": "table_s3.base.open_dur_mean_yr",
+      "line": 149,
+      "rendered": "93.1"
+    },
+    {
+      "name": "stats.s3_base_open_frac.estimate",
+      "line": 149,
+      "rendered": "0.080"
+    },
+    {
+      "name": "table_s3.base.event_vol_mean_m3_per_m",
+      "line": 149,
+      "rendered": "3737"
+    },
+    {
+      "name": "table_s3.base.event_vol_sd_m3_per_m",
+      "line": 149,
+      "rendered": "26"
+    },
+    {
+      "name": "table_s3.base.peak_flux_mean_mmyr",
+      "line": 149,
+      "rendered": "352"
+    },
+    {
+      "name": "table_s3.base.pulse_share_mean",
+      "line": 149,
+      "rendered": "0.46"
+    },
+    {
+      "name": "table_s3.ss_low.period_mean_yr",
+      "line": 151,
+      "rendered": "352"
+    },
+    {
+      "name": "table_s3.base.period_mean_yr",
+      "line": 151,
+      "rendered": "1168"
+    },
+    {
+      "name": "table_s3.ss_high.period_mean_yr",
+      "line": 151,
+      "rendered": "3502"
+    },
+    {
+      "name": "stats.s3_period_vs_ss.estimate",
+      "line": 151,
+      "rendered": "1.00"
+    },
+    {
+      "name": "stats.s3_period_vs_ss.ci95_lo",
+      "line": 151,
+      "rendered": "0.99"
+    },
+    {
+      "name": "stats.s3_period_vs_ss.ci95_hi",
+      "line": 151,
+      "rendered": "1.01"
+    },
+    {
+      "name": "stats.s3_period_vs_ss.r2",
+      "line": 151,
+      "rendered": "1.000"
+    },
+    {
+      "name": "stats.s3_vol_vs_ss.estimate",
+      "line": 151,
+      "rendered": "1.00"
+    },
+    {
+      "name": "table_s3.ss_low.pulse_share_mean",
+      "line": 151,
+      "rendered": "0.457"
+    },
+    {
+      "name": "table_s3.base.pulse_share_mean",
+      "line": 151,
+      "rendered": "0.457"
+    },
+    {
+      "name": "table_s3.ss_high.pulse_share_mean",
+      "line": 151,
+      "rendered": "0.457"
+    },
+    {
+      "name": "table_s3.q0_low.q0_mmyr",
+      "line": 153,
+      "rendered": "0.25"
+    },
+    {
+      "name": "table_s3.q0_low.period_mean_yr",
+      "line": 153,
+      "rendered": "10157"
+    },
+    {
+      "name": "stats.s3_q0_low_over_base_period.estimate",
+      "line": 153,
+      "rendered": "8.7"
+    },
+    {
+      "name": "stats.s3_q0_low_over_base_event_vol.estimate",
+      "line": 153,
+      "rendered": "0.98"
+    },
+    {
+      "name": "stats.s3_q0_low_over_base_open_dur.estimate",
+      "line": 153,
+      "rendered": "0.93"
+    },
+    {
+      "name": "table_s3.q0_high.q0_mmyr",
+      "line": 153,
+      "rendered": "1.0"
+    },
+    {
+      "name": "table_s3.q0_high.period_mean_yr",
+      "line": 153,
+      "rendered": "636"
+    },
+    {
+      "name": "stats.s3_q0_high_over_base_period.estimate",
+      "line": 153,
+      "rendered": "0.54"
+    },
+    {
+      "name": "table_s3.q0_high.event_vol_mean_m3_per_m",
+      "line": 153,
+      "rendered": "5102"
+    },
+    {
+      "name": "table_s3.q0_high.pulse_share_mean",
+      "line": 153,
+      "rendered": "0.57"
+    },
+    {
+      "name": "table_s3.q0_low.q0_mmyr",
+      "line": 153,
+      "rendered": "0.25"
+    },
+    {
+      "name": "table_s3.q0_low.pulse_share_mean",
+      "line": 153,
+      "rendered": "0.10"
+    },
+    {
+      "name": "table_s3.base.R_open",
+      "line": 155,
+      "rendered": "1000"
+    },
+    {
+      "name": "table_s3.ropen_high.R_open",
+      "line": 155,
+      "rendered": "10000"
+    },
+    {
+      "name": "table_s3.base.open_dur_mean_yr",
+      "line": 155,
+      "rendered": "93.1"
+    },
+    {
+      "name": "table_s3.ropen_high.open_dur_mean_yr",
+      "line": 155,
+      "rendered": "3.86"
+    },
+    {
+      "name": "stats.s3_ropen_high_over_base_open_dur.estimate",
+      "line": 155,
+      "rendered": "0.041"
+    },
+    {
+      "name": "table_s3.base.peak_flux_mean_mmyr",
+      "line": 155,
+      "rendered": "352"
+    },
+    {
+      "name": "table_s3.ropen_high.peak_flux_mean_mmyr",
+      "line": 155,
+      "rendered": "3710"
+    },
+    {
+      "name": "stats.s3_ropen_high_over_base_peak_flux.estimate",
+      "line": 155,
+      "rendered": "10.6"
+    },
+    {
+      "name": "table_s3.ropen_high.event_vol_mean_m3_per_m",
+      "line": 155,
+      "rendered": "1679"
+    },
+    {
+      "name": "stats.s3_ropen_high_over_base_event_vol.estimate",
+      "line": 155,
+      "rendered": "0.45"
+    },
+    {
+      "name": "table_s3.ropen_high.period_mean_yr",
+      "line": 155,
+      "rendered": "717"
+    },
+    {
+      "name": "stats.s3_ropen_high_over_base_period.estimate",
+      "line": 155,
+      "rendered": "0.61"
+    },
+    {
+      "name": "table_s3.base.pulse_share_mean",
+      "line": 155,
+      "rendered": "0.46"
+    },
+    {
+      "name": "table_s3.ropen_high.pulse_share_mean",
+      "line": 155,
+      "rendered": "0.33"
+    },
+    {
+      "name": "open_regime.R_open",
+      "line": 157,
+      "rendered": "100"
+    },
+    {
+      "name": "open_regime.steps",
+      "line": 157,
+      "rendered": "400000"
+    },
+    {
+      "name": "open_regime.t_end_yr",
+      "line": 157,
+      "rendered": "202764"
+    },
+    {
+      "name": "open_regime.cycles_completed",
+      "line": 157,
+      "rendered": "0"
+    },
+    {
+      "name": "table_flow.r100.p_flow_mpa",
+      "line": 157,
+      "rendered": "7.01"
+    },
+    {
+      "name": "table_flow.r300.p_flow_mpa",
+      "line": 157,
+      "rendered": "2.95"
+    },
+    {
+      "name": "table_flow.r1000.p_flow_mpa",
+      "line": 157,
+      "rendered": "0.98"
+    },
+    {
+      "name": "table_flow.r10000.p_flow_mpa",
+      "line": 157,
+      "rendered": "0.10"
+    },
+    {
+      "name": "params.p_close_mpa",
+      "line": 157,
+      "rendered": "5"
+    },
+    {
+      "name": "stats.s3_rcrit_open.estimate",
+      "line": 157,
+      "rendered": "153"
+    },
+    {
+      "name": "stats.s3_base_period_drift.estimate",
+      "line": 159,
+      "rendered": "-0.5%"
+    },
+    {
+      "name": "stats.s3_base_vol_drift.estimate",
+      "line": 159,
+      "rendered": "2.0%"
+    },
+    {
+      "name": "table_grid.h100.nx",
+      "line": 169,
+      "rendered": "140"
+    },
+    {
+      "name": "table_grid.h100.nz",
+      "line": 169,
+      "rendered": "80"
+    },
+    {
+      "name": "table_grid.h100.F",
+      "line": 169,
+      "rendered": "0.601"
+    },
+    {
+      "name": "table_grid.h100.q_peak_mmyr",
+      "line": 169,
+      "rendered": "33.0"
+    },
+    {
+      "name": "table_grid.h100.q_avg_mmyr",
+      "line": 169,
+      "rendered": "0.96"
+    },
+    {
+      "name": "table_grid.h50.nx",
+      "line": 170,
+      "rendered": "280"
+    },
+    {
+      "name": "table_grid.h50.nz",
+      "line": 170,
+      "rendered": "160"
+    },
+    {
+      "name": "table_grid.h50.F",
+      "line": 170,
+      "rendered": "0.631"
+    },
+    {
+      "name": "table_grid.h50.q_peak_mmyr",
+      "line": 170,
+      "rendered": "37.3"
+    },
+    {
+      "name": "table_grid.h50.q_avg_mmyr",
+      "line": 170,
+      "rendered": "1.04"
+    },
+    {
+      "name": "table_grid.h25.nx",
+      "line": 171,
+      "rendered": "560"
+    },
+    {
+      "name": "table_grid.h25.nz",
+      "line": 171,
+      "rendered": "320"
+    },
+    {
+      "name": "table_grid.h25.F",
+      "line": 171,
+      "rendered": "0.643"
+    },
+    {
+      "name": "table_grid.h25.q_peak_mmyr",
+      "line": 171,
+      "rendered": "47.0"
+    },
+    {
+      "name": "table_grid.h25.q_avg_mmyr",
+      "line": 171,
+      "rendered": "1.08"
+    },
+    {
+      "name": "table_grid.h100.F",
+      "line": 173,
+      "rendered": "0.601"
+    },
+    {
+      "name": "table_grid.h25.F",
+      "line": 173,
+      "rendered": "0.643"
+    },
+    {
+      "name": "stats.grid_rel_h25_vs_h100.estimate",
+      "line": 173,
+      "rendered": "0.069"
+    },
+    {
+      "name": "stats.grid_rel_h25_vs_h50.estimate",
+      "line": 173,
+      "rendered": "0.018"
+    },
+    {
+      "name": "table_grid.h100.q_peak_mmyr",
+      "line": 173,
+      "rendered": "33.0"
+    },
+    {
+      "name": "table_grid.h25.q_peak_mmyr",
+      "line": 173,
+      "rendered": "47.0"
+    },
+    {
+      "name": "stats.grid_peak_h25_vs_h100.estimate",
+      "line": 173,
+      "rendered": "0.42"
+    },
+    {
+      "name": "table_s1.r10_dip60.F_surf",
+      "line": 181,
+      "rendered": "0.148"
+    },
+    {
+      "name": "table_s1.r10000_dip60.F_surf",
+      "line": 181,
+      "rendered": "0.993"
+    },
+    {
+      "name": "table_s1.r10_dip60.F_surf",
+      "line": 181,
+      "rendered": "0.148"
+    },
+    {
+      "name": "table_s1.r1000_dip60.F_surf",
+      "line": 181,
+      "rendered": "0.937"
+    },
+    {
+      "name": "table_s1.r10000_dip60.F_surf",
+      "line": 181,
+      "rendered": "0.993"
+    },
+    {
+      "name": "stats.s2_blind_peak_ratio_2000.estimate",
+      "line": 181,
+      "rendered": "0.025"
+    },
+    {
+      "name": "table_s2.through_w300.W50_km",
+      "line": 181,
+      "rendered": "0.3"
+    },
+    {
+      "name": "table_s2.blind_tip2000.W50_km",
+      "line": 181,
+      "rendered": "5.8"
+    },
+    {
+      "name": "stats.s2_width_gain_100_vs_300.estimate",
+      "line": 181,
+      "rendered": "0.09"
+    },
+    {
+      "name": "stats.s2_width_gain_1000_vs_300.estimate",
+      "line": 181,
+      "rendered": "1.43"
+    },
+    {
+      "name": "stats.s2_lens_mid_gain.estimate",
+      "line": 181,
+      "rendered": "1.23"
+    },
+    {
+      "name": "stats.s1_dip_ratio_r100.estimate",
+      "line": 181,
+      "rendered": "1.60"
+    },
+    {
+      "name": "stats.s1_dip_ratio_r1000.estimate",
+      "line": 181,
+      "rendered": "1.08"
+    },
+    {
+      "name": "params.q0_mmyr",
+      "line": 187,
+      "rendered": "0.5"
+    },
+    {
+      "name": "params.R_open",
+      "line": 187,
+      "rendered": "1000"
+    },
+    {
+      "name": "table_s3.base.period_mean_yr",
+      "line": 187,
+      "rendered": "1168"
+    },
+    {
+      "name": "table_s3.base.open_dur_mean_yr",
+      "line": 187,
+      "rendered": "93"
+    },
+    {
+      "name": "stats.s3_base_open_frac.estimate",
+      "line": 187,
+      "rendered": "0.080"
+    },
+    {
+      "name": "stats.s3_period_vs_ss.estimate",
+      "line": 187,
+      "rendered": "1.00"
+    },
+    {
+      "name": "stats.s3_period_vs_ss.ci95_lo",
+      "line": 187,
+      "rendered": "0.99"
+    },
+    {
+      "name": "stats.s3_period_vs_ss.ci95_hi",
+      "line": 187,
+      "rendered": "1.01"
+    },
+    {
+      "name": "open_regime.steps",
+      "line": 187,
+      "rendered": "400000"
+    },
+    {
+      "name": "open_regime.cycles_completed",
+      "line": 187,
+      "rendered": "0"
+    },
+    {
+      "name": "stats.s3_rcrit_open.estimate",
+      "line": 187,
+      "rendered": "153"
+    },
+    {
+      "name": "table_s3.base.pulse_share_mean",
+      "line": 189,
+      "rendered": "0.46"
+    },
+    {
+      "name": "table_s3.ropen_high.pulse_share_mean",
+      "line": 189,
+      "rendered": "0.33"
+    },
+    {
+      "name": "table_s3.base.pulse_share_mean",
+      "line": 189,
+      "rendered": "0.46"
+    },
+    {
+      "name": "table_s3.q0_high.pulse_share_mean",
+      "line": 189,
+      "rendered": "0.57"
+    },
+    {
+      "name": "table_s3.q0_low.q0_mmyr",
+      "line": 189,
+      "rendered": "0.25"
+    },
+    {
+      "name": "stats.s3_q0_low_over_base_period.estimate",
+      "line": 189,
+      "rendered": "8.7"
+    },
+    {
+      "name": "table_s3.q0_low.pulse_share_mean",
+      "line": 189,
+      "rendered": "0.10"
+    },
+    {
+      "name": "table_s2.through_w300.F_surf",
+      "line": 195,
+      "rendered": "0.601"
+    },
+    {
+      "name": "table_s2.through_w300.W50_km",
+      "line": 195,
+      "rendered": "0.3"
+    },
+    {
+      "name": "table_s2.blind_tip2000.F_base",
+      "line": 197,
+      "rendered": "0.523"
+    },
+    {
+      "name": "stats.s2_blind_peak_ratio_2000.estimate",
+      "line": 197,
+      "rendered": "0.025"
+    },
+    {
+      "name": "table_s2.blind_tip2000.W50_km",
+      "line": 197,
+      "rendered": "5.8"
+    },
+    {
+      "name": "table_s2.through_w300.F_mid",
+      "line": 197,
+      "rendered": "0.597"
+    },
+    {
+      "name": "table_s2.dilational_lens.F_mid",
+      "line": 197,
+      "rendered": "0.735"
+    },
+    {
+      "name": "table_s2.dilational_lens.E_mid",
+      "line": 197,
+      "rendered": "3.43"
+    },
+    {
+      "name": "table_s3.base.period_mean_yr",
+      "line": 199,
+      "rendered": "1168"
+    },
+    {
+      "name": "table_s3.base.open_dur_mean_yr",
+      "line": 199,
+      "rendered": "93"
+    },
+    {
+      "name": "table_s3.base.event_vol_mean_m3_per_m",
+      "line": 199,
+      "rendered": "3737"
+    },
+    {
+      "name": "stats.grid_rel_h25_vs_h100.estimate",
+      "line": 203,
+      "rendered": "0.069"
+    },
+    {
+      "name": "table_s1.r10_dip60.F_surf",
+      "line": 209,
+      "rendered": "0.148"
+    },
+    {
+      "name": "table_s1.r10000_dip60.F_surf",
+      "line": 209,
+      "rendered": "0.993"
+    },
+    {
+      "name": "stats.s1_logit_slope_dip60.estimate",
+      "line": 209,
+      "rendered": "2.25"
+    },
+    {
+      "name": "stats.s1_logit_slope_dip60.ci95_lo",
+      "line": 209,
+      "rendered": "2.15"
+    },
+    {
+      "name": "stats.s1_logit_slope_dip60.ci95_hi",
+      "line": 209,
+      "rendered": "2.35"
+    },
+    {
+      "name": "stats.s1_parallel_channel.estimate",
+      "line": 209,
+      "rendered": "0.017"
+    },
+    {
+      "name": "stats.s1_dip_ratio_r100.estimate",
+      "line": 210,
+      "rendered": "1.60"
+    },
+    {
+      "name": "stats.s1_dip_ratio_r1000.estimate",
+      "line": 210,
+      "rendered": "1.08"
+    },
+    {
+      "name": "table_s2.through_w300.F_surf",
+      "line": 211,
+      "rendered": "0.601"
+    },
+    {
+      "name": "table_s2.through_w300.W50_km",
+      "line": 211,
+      "rendered": "0.3"
+    },
+    {
+      "name": "table_s2.through_w300.q_peak_mmyr",
+      "line": 211,
+      "rendered": "33.0"
+    },
+    {
+      "name": "table_s2.blind_tip2000.q_peak_mmyr",
+      "line": 211,
+      "rendered": "0.82"
+    },
+    {
+      "name": "table_s2.blind_tip2000.W50_km",
+      "line": 211,
+      "rendered": "5.8"
+    },
+    {
+      "name": "table_s2.through_w300.F_mid",
+      "line": 211,
+      "rendered": "0.597"
+    },
+    {
+      "name": "table_s2.dilational_lens.F_mid",
+      "line": 211,
+      "rendered": "0.735"
+    },
+    {
+      "name": "table_s3.base.period_mean_yr",
+      "line": 212,
+      "rendered": "1168"
+    },
+    {
+      "name": "table_s3.base.open_dur_mean_yr",
+      "line": 212,
+      "rendered": "93"
+    },
+    {
+      "name": "table_s3.base.event_vol_mean_m3_per_m",
+      "line": 212,
+      "rendered": "3737"
+    },
+    {
+      "name": "table_s3.base.pulse_share_mean",
+      "line": 212,
+      "rendered": "0.46"
+    },
+    {
+      "name": "stats.s3_period_vs_ss.estimate",
+      "line": 212,
+      "rendered": "1.00"
+    },
+    {
+      "name": "stats.s3_q0_low_over_base_period.estimate",
+      "line": 212,
+      "rendered": "8.7"
+    },
+    {
+      "name": "stats.s3_rcrit_open.estimate",
+      "line": 212,
+      "rendered": "153"
+    },
+    {
+      "name": "stats.s3_total_steps.estimate",
+      "line": 225,
+      "rendered": "946337"
+    },
+    {
+      "name": "stats.s3_wall_seconds_sum.estimate",
+      "line": 225,
+      "rendered": "727"
+    }
+  ],
+  "sources": [
+    "open_regime.csv:R_open",
+    "open_regime.csv:cycles_completed",
+    "open_regime.csv:steps",
+    "open_regime.csv:t_end_yr",
+    "params.json:D_km",
+    "params.json:R_open",
+    "params.json:R_s1_max",
+    "params.json:R_s1_min",
+    "params.json:R_seal",
+    "params.json:W_km",
+    "params.json:dP_mpa",
+    "params.json:dip_deg",
+    "params.json:dip_max",
+    "params.json:dip_min",
+    "params.json:dt_open_yr",
+    "params.json:dt_seal_yr",
+    "params.json:fault_width_m",
+    "params.json:h_m",
+    "params.json:lens_a_m",
+    "params.json:lens_b_m",
+    "params.json:monitor_depth_m",
+    "params.json:nx",
+    "params.json:nz",
+    "params.json:p_close_mpa",
+    "params.json:p_fail_mpa",
+    "params.json:q0_high_mmyr",
+    "params.json:q0_low_mmyr",
+    "params.json:q0_mmyr",
+    "params.json:s3_cycles",
+    "params.json:s3_summary_from",
+    "params.json:tip_deep_m",
+    "params.json:tip_shallow_m",
+    "stats.csv:ci95_hi",
+    "stats.csv:ci95_lo",
+    "stats.csv:estimate",
+    "stats.csv:r2",
+    "table_flow.csv:p_flow_mpa",
+    "table_grid.csv:F",
+    "table_grid.csv:nx",
+    "table_grid.csv:nz",
+    "table_grid.csv:q_avg_mmyr",
+    "table_grid.csv:q_peak_mmyr",
+    "table_s1.csv:F_surf",
+    "table_s1.csv:q_avg_mmyr",
+    "table_s1.csv:q_peak_mmyr",
+    "table_s2.csv:E_mid",
+    "table_s2.csv:F_base",
+    "table_s2.csv:F_mid",
+    "table_s2.csv:F_surf",
+    "table_s2.csv:W50_km",
+    "table_s2.csv:q_avg_mmyr",
+    "table_s2.csv:q_peak_mmyr",
+    "table_s3.csv:R_open",
+    "table_s3.csv:event_vol_mean_m3_per_m",
+    "table_s3.csv:event_vol_sd_m3_per_m",
+    "table_s3.csv:open_dur_mean_yr",
+    "table_s3.csv:peak_flux_mean_mmyr",
+    "table_s3.csv:period_mean_yr",
+    "table_s3.csv:period_sd_yr",
+    "table_s3.csv:pulse_share_mean",
+    "table_s3.csv:q0_mmyr"
+  ],
+  "generator": {
+    "name": "claimforge",
+    "version": "1.3.0",
+    "commit": "1d960b5"
+  },
+  "built": "2026-12-14T17:14:31Z",
+  "spec": "spec.md",
+  "manifest": "manifest.json"
+}
