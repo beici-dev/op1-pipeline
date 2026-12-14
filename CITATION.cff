@@ -10,5 +10,8 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.25199111"
     description: "This release"
+  - type: doi
+    value: "10.5281/zenodo.25199110"
+    description: "Concept DOI, always resolves to the latest version"
 url: "https://github.com/beici-dev/op1-pipeline"
 license: MIT
