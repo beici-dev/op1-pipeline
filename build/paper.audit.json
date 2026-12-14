@@ -1,7 +1,7 @@
 {
   "verdict": "PASS",
   "numbers": {
-    "checked": 145,
+    "checked": 131,
     "unexplained": 0
   },
   "claims": {
@@ -686,9 +686,9 @@
   "generator": {
     "name": "claimforge",
     "version": "1.3.0",
-    "commit": "unknown"
+    "commit": "a128e63"
   },
-  "built": "2026-12-14T00:44:47Z",
+  "built": "2026-12-14T15:04:02Z",
   "spec": "spec.md",
   "manifest": "manifest.json"
 }
