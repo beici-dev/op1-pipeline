@@ -3,12 +3,12 @@ message: "If you use this work, please cite the archived release."
 title: "OP1: a 26-stage, multi-model research pipeline with a number-provenance gate"
 authors:
   - name: "beici-dev"
-version: "0.1.2"
-date-released: "2026-12-15"
-doi: "10.5281/zenodo.25206707"
+version: "0.1.3"
+date-released: "2026-12-18"
+doi: "10.5281/zenodo.25343773"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.25206707"
+    value: "10.5281/zenodo.25343773"
     description: "This release"
   - type: doi
     value: "10.5281/zenodo.25199110"
