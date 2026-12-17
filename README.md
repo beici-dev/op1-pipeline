@@ -90,7 +90,7 @@ claimforge build spec.md -m manifest.json --allowlist allowlist.txt -o build
 
 - 已知限制：示例论文只在单一算法族（标准化 + L2 逻辑回归）上测量；模型路由与闸门是工程实现，不构成同行评审或独立复现。
 - `docs/peer_review.md`、`docs/third_party_review.md` 是流水线内的模型评审意见，不是外部审稿。
-- 发布：见 `CITATION.cff` 与 Zenodo 记录（当前版本 v0.1.2，DOI 10.5281/zenodo.25206707，concept DOI 10.5281/zenodo.25199110）。
+- 发布：见 `CITATION.cff` 与 Zenodo 记录（当前版本 v0.1.3，DOI 10.5281/zenodo.25343773，concept DOI 10.5281/zenodo.25199110）。
 
 ## 许可
 
