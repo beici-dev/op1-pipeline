@@ -43,10 +43,11 @@ key 上按阶段分配 6 个模型（通义 / DeepSeek / Kimi / GLM）；稿件�
 | `code/` | 实验脚本：`cv_bias_study.py`（主实验）、`analyze.py`、`probe_design.py` |
 | `plans/` | 各阶段计划与决定 |
 | `docs/` | 文献、综合、同行评审、第三方评审、修订等中间文档 |
-| `pipeline/` | `llm.mjs` 路由器、`smoke.mjs` 路由自检、`doctor.mjs`、`state.json`、`verdict.json` |
+| `pipeline/` | `llm.mjs` 路由器、`smoke.mjs` 路由自检、`doctor.mjs`、`verify_citations.py`、`state.json`、`verdict.json` |
 | `config/models.json` | 26 个阶段到 6 个模型的路由与价格表（不要改路由表来隐藏错误） |
+| `citations.json` | `CITATION_VERIFY` 的输入清单：每条给出 DOI 或出版社页面 URL 与待核对字段 |
 | `build/` | 渲染后的稿件、审计 JSON 与 PDF |
-| `tests/` | 回归测试（路由表、审计、结果形状、凭据边界） |
+| `tests/` | 回归测试（路由表、审计、结果形状、凭据边界、文献核对） |
 
 ## 快速开始
 
@@ -70,7 +71,21 @@ claimforge build spec.md -m manifest.json --allowlist allowlist.txt -o build
 ```
 
 `pipeline/doctor.mjs` 检查目录、阶段状态与配置；`pipeline/state.json` 记录 26 个阶段的完成状态，
-`pipeline/verdict.json` 是最近一次闸门结果。
+`pipeline/verdict.json` 是最近一次闸门结果。`pipeline/llm.mjs` 的路由表之外，`pipeline/verify_citations.py`
+负责 `CITATION_VERIFY` 阶段，详见下一节。
+
+## CITATION_VERIFY 自动核对
+
+```bash
+# 核对 citations.json：有 DOI 走 Crossref，有页面 URL 抓 citation_* meta 标签
+python3 pipeline/verify_citations.py --fulltext \
+    --out docs/citation_verify.json --markdown docs/citation_verify.auto.md
+```
+
+- 输出 `docs/citation_verify.json`（protocol `op1/citation-verify/0.1`，逐条字段对比与来源）和可选 Markdown 表。
+- `--fulltext`：对带 `must_contain` 的条目下载全文（页面 meta 的 `citation_pdf_url`，或 `--scihub-cmd` 指定的外部 scihub-cli），用 `pdftotext` 抽取文本后检查关键词；4 个 JMLR 条目在仓库运行中实测 4/4 通过。
+- 退出码：`0` = PASS 或 WARN，`1` = REJECT（元数据或全文任一处 mismatch），`2` = 用法/输入错误；`--strict` 时 WARN 也返回 1。
+- 当前结果：7/7 元数据 verified（R1/R6/R7 via Crossref，R2–R5 via JMLR meta），全文 4/4 verified；R1/R6/R7 无 `pdf_url`，全文未自动获取。
 
 ## 模型路由
 

@@ -1,0 +1,533 @@
+{
+  "protocol": "op1/citation-verify/0.1",
+  "checked_at": "2026-12-25T04:13:19+00:00",
+  "verdict": "PASS",
+  "summary": {
+    "total": 7,
+    "verified": 7,
+    "unresolved": 0,
+    "mismatch": 0,
+    "fulltext_verified": 4,
+    "fulltext_mismatch": 0,
+    "fulltext_unavailable": 0
+  },
+  "entries": [
+    {
+      "id": "R1",
+      "citation": "Varma S., Simon R. Bias in error estimation when using cross-validation for model selection. BMC Bioinformatics 7:91, 2006.",
+      "doi": "10.1186/1471-2105-7-91",
+      "url": "",
+      "source": "crossref",
+      "source_url": "https://api.crossref.org/works/10.1186/1471-2105-7-91",
+      "status": "verified",
+      "fields": {
+        "title": {
+          "expected": "Bias in error estimation when using cross-validation for model selection",
+          "observed": "Bias in error estimation when using cross-validation for model selection",
+          "status": "match"
+        },
+        "container": {
+          "expected": "BMC Bioinformatics",
+          "observed": "BMC Bioinformatics",
+          "status": "match"
+        },
+        "year": {
+          "expected": 2006,
+          "observed": "2006",
+          "status": "match"
+        },
+        "volume": {
+          "expected": "7",
+          "observed": "7",
+          "status": "match"
+        },
+        "page": {
+          "expected": "91",
+          "observed": "91",
+          "status": "match"
+        },
+        "authors": {
+          "expected": [
+            "Varma",
+            "Simon"
+          ],
+          "observed": [
+            "Varma",
+            "Simon"
+          ],
+          "status": "match"
+        }
+      },
+      "observed": {
+        "title": "Bias in error estimation when using cross-validation for model selection",
+        "container": "BMC Bioinformatics",
+        "year": "2006",
+        "volume": "7",
+        "issue": "1",
+        "page": "91",
+        "authors": [
+          "Varma",
+          "Simon"
+        ],
+        "pdf_url": ""
+      }
+    },
+    {
+      "id": "R2",
+      "citation": "Cawley G.C., Talbot N.L.C. On Over-fitting in Model Selection and Subsequent Selection Bias in Performance Evaluation. JMLR 11(70):2079-2107, 2010.",
+      "doi": "",
+      "url": "https://www.jmlr.org/papers/v11/cawley10a.html",
+      "source": "page",
+      "source_url": "https://www.jmlr.org/papers/v11/cawley10a.html",
+      "status": "verified",
+      "fields": {
+        "title": {
+          "expected": "On Over-fitting in Model Selection and Subsequent Selection Bias in Performance Evaluation",
+          "observed": "On Over-fitting in Model Selection and Subsequent Selection Bias in Performance Evaluation",
+          "status": "match"
+        },
+        "container": {
+          "expected": "Journal of Machine Learning Research",
+          "observed": "Journal of Machine Learning Research",
+          "status": "match"
+        },
+        "year": {
+          "expected": 2010,
+          "observed": "2010",
+          "status": "match"
+        },
+        "volume": {
+          "expected": "11",
+          "observed": "11",
+          "status": "match"
+        },
+        "issue": {
+          "expected": "70",
+          "observed": "70",
+          "status": "match"
+        },
+        "page": {
+          "expected": "2079-2107",
+          "observed": "2079-2107",
+          "status": "match"
+        },
+        "authors": {
+          "expected": [
+            "Cawley",
+            "Talbot"
+          ],
+          "observed": [
+            "Gavin C. Cawley",
+            "Nicola L. C. Talbot"
+          ],
+          "status": "match"
+        }
+      },
+      "observed": {
+        "title": "On Over-fitting in Model Selection and Subsequent Selection Bias in Performance Evaluation",
+        "container": "Journal of Machine Learning Research",
+        "year": "2010",
+        "volume": "11",
+        "issue": "70",
+        "page": "2079-2107",
+        "authors": [
+          "Gavin C. Cawley",
+          "Nicola L. C. Talbot"
+        ],
+        "pdf_url": "http://jmlr.org/papers/volume11/cawley10a/cawley10a.pdf"
+      },
+      "fulltext": {
+        "status": "verified",
+        "via": "http://jmlr.org/papers/volume11/cawley10a/cawley10a.pdf",
+        "checks": [
+          {
+            "text": "over-fitting",
+            "status": "match"
+          }
+        ]
+      }
+    },
+    {
+      "id": "R3",
+      "citation": "Bergstra J., Bengio Y. Random Search for Hyper-Parameter Optimization. JMLR 13(10):281-305, 2012.",
+      "doi": "",
+      "url": "https://www.jmlr.org/papers/v13/bergstra12a.html",
+      "source": "page",
+      "source_url": "https://www.jmlr.org/papers/v13/bergstra12a.html",
+      "status": "verified",
+      "fields": {
+        "title": {
+          "expected": "Random Search for Hyper-Parameter Optimization",
+          "observed": "Random Search for Hyper-Parameter Optimization",
+          "status": "match"
+        },
+        "container": {
+          "expected": "Journal of Machine Learning Research",
+          "observed": "Journal of Machine Learning Research",
+          "status": "match"
+        },
+        "year": {
+          "expected": 2012,
+          "observed": "2012",
+          "status": "match"
+        },
+        "volume": {
+          "expected": "13",
+          "observed": "13",
+          "status": "match"
+        },
+        "issue": {
+          "expected": "10",
+          "observed": "10",
+          "status": "match"
+        },
+        "page": {
+          "expected": "281-305",
+          "observed": "281-305",
+          "status": "match"
+        },
+        "authors": {
+          "expected": [
+            "Bergstra",
+            "Bengio"
+          ],
+          "observed": [
+            "James Bergstra",
+            "Yoshua Bengio"
+          ],
+          "status": "match"
+        }
+      },
+      "observed": {
+        "title": "Random Search for Hyper-Parameter Optimization",
+        "container": "Journal of Machine Learning Research",
+        "year": "2012",
+        "volume": "13",
+        "issue": "10",
+        "page": "281-305",
+        "authors": [
+          "James Bergstra",
+          "Yoshua Bengio"
+        ],
+        "pdf_url": "http://jmlr.org/papers/volume13/bergstra12a/bergstra12a.pdf"
+      },
+      "fulltext": {
+        "status": "verified",
+        "via": "http://jmlr.org/papers/volume13/bergstra12a/bergstra12a.pdf",
+        "checks": [
+          {
+            "text": "random search",
+            "status": "match"
+          }
+        ]
+      }
+    },
+    {
+      "id": "R4",
+      "citation": "Demsar J. Statistical Comparisons of Classifiers over Multiple Data Sets. JMLR 7(1):1-30, 2006.",
+      "doi": "",
+      "url": "https://www.jmlr.org/papers/v7/demsar06a.html",
+      "source": "page",
+      "source_url": "https://www.jmlr.org/papers/v7/demsar06a.html",
+      "status": "verified",
+      "fields": {
+        "title": {
+          "expected": "Statistical Comparisons of Classifiers over Multiple Data Sets",
+          "observed": "Statistical Comparisons of Classifiers over Multiple Data Sets",
+          "status": "match"
+        },
+        "container": {
+          "expected": "Journal of Machine Learning Research",
+          "observed": "Journal of Machine Learning Research",
+          "status": "match"
+        },
+        "year": {
+          "expected": 2006,
+          "observed": "2006",
+          "status": "match"
+        },
+        "volume": {
+          "expected": "7",
+          "observed": "7",
+          "status": "match"
+        },
+        "issue": {
+          "expected": "1",
+          "observed": "1",
+          "status": "match"
+        },
+        "page": {
+          "expected": "1-30",
+          "observed": "1-30",
+          "status": "match"
+        },
+        "authors": {
+          "expected": [
+            "Demsar"
+          ],
+          "observed": [
+            "Janez Demšar"
+          ],
+          "status": "match"
+        }
+      },
+      "observed": {
+        "title": "Statistical Comparisons of Classifiers over Multiple Data Sets",
+        "container": "Journal of Machine Learning Research",
+        "year": "2006",
+        "volume": "7",
+        "issue": "1",
+        "page": "1-30",
+        "authors": [
+          "Janez Demšar"
+        ],
+        "pdf_url": "http://jmlr.org/papers/volume7/demsar06a/demsar06a.pdf"
+      },
+      "fulltext": {
+        "status": "verified",
+        "via": "http://jmlr.org/papers/volume7/demsar06a/demsar06a.pdf",
+        "checks": [
+          {
+            "text": "Friedman",
+            "status": "match"
+          }
+        ]
+      }
+    },
+    {
+      "id": "R5",
+      "citation": "Pedregosa F. et al. Scikit-learn: Machine Learning in Python. JMLR 12(85):2825-2830, 2011.",
+      "doi": "",
+      "url": "https://www.jmlr.org/papers/v12/pedregosa11a.html",
+      "source": "page",
+      "source_url": "https://www.jmlr.org/papers/v12/pedregosa11a.html",
+      "status": "verified",
+      "fields": {
+        "title": {
+          "expected": "Scikit-learn: Machine Learning in Python",
+          "observed": "Scikit-learn: Machine Learning in Python",
+          "status": "match"
+        },
+        "container": {
+          "expected": "Journal of Machine Learning Research",
+          "observed": "Journal of Machine Learning Research",
+          "status": "match"
+        },
+        "year": {
+          "expected": 2011,
+          "observed": "2011",
+          "status": "match"
+        },
+        "volume": {
+          "expected": "12",
+          "observed": "12",
+          "status": "match"
+        },
+        "issue": {
+          "expected": "85",
+          "observed": "85",
+          "status": "match"
+        },
+        "page": {
+          "expected": "2825-2830",
+          "observed": "2825-2830",
+          "status": "match"
+        },
+        "authors": {
+          "expected": [
+            "Pedregosa"
+          ],
+          "observed": [
+            "Fabian Pedregosa",
+            "Gaël Varoquaux",
+            "Alexandre Gramfort",
+            "Vincent Michel",
+            "Bertrand Thirion",
+            "Olivier Grisel",
+            "Mathieu Blondel",
+            "Peter Prettenhofer",
+            "Ron Weiss",
+            "Vincent Dubourg",
+            "Jake Vanderplas",
+            "Alexandre Passos",
+            "David Cournapeau",
+            "Matthieu Brucher",
+            "Matthieu Perrot",
+            "Édouard Duchesnay"
+          ],
+          "status": "match"
+        }
+      },
+      "observed": {
+        "title": "Scikit-learn: Machine Learning in Python",
+        "container": "Journal of Machine Learning Research",
+        "year": "2011",
+        "volume": "12",
+        "issue": "85",
+        "page": "2825-2830",
+        "authors": [
+          "Fabian Pedregosa",
+          "Gaël Varoquaux",
+          "Alexandre Gramfort",
+          "Vincent Michel",
+          "Bertrand Thirion",
+          "Olivier Grisel",
+          "Mathieu Blondel",
+          "Peter Prettenhofer",
+          "Ron Weiss",
+          "Vincent Dubourg",
+          "Jake Vanderplas",
+          "Alexandre Passos",
+          "David Cournapeau",
+          "Matthieu Brucher",
+          "Matthieu Perrot",
+          "Édouard Duchesnay"
+        ],
+        "pdf_url": "http://jmlr.org/papers/volume12/pedregosa11a/pedregosa11a.pdf"
+      },
+      "fulltext": {
+        "status": "verified",
+        "via": "http://jmlr.org/papers/volume12/pedregosa11a/pedregosa11a.pdf",
+        "checks": [
+          {
+            "text": "scikit-learn",
+            "status": "match"
+          }
+        ]
+      }
+    },
+    {
+      "id": "R6",
+      "citation": "Efron B., Tibshirani R.J. Improvements on cross-validation: the .632+ bootstrap method. JASA 92:548-560, 1997.",
+      "doi": "10.1080/01621459.1997.10474007",
+      "url": "",
+      "source": "crossref",
+      "source_url": "https://api.crossref.org/works/10.1080/01621459.1997.10474007",
+      "status": "verified",
+      "fields": {
+        "title": {
+          "expected": "Improvements on cross-validation: the .632+ bootstrap method",
+          "observed": "Improvements on Cross-Validation: The 632+ Bootstrap Method",
+          "status": "match"
+        },
+        "container": {
+          "expected": "Journal of the American Statistical Association",
+          "observed": "Journal of the American Statistical Association",
+          "status": "match"
+        },
+        "year": {
+          "expected": 1997,
+          "observed": "1997",
+          "status": "match"
+        },
+        "volume": {
+          "expected": "92",
+          "observed": "92",
+          "status": "match"
+        },
+        "issue": {
+          "expected": "438",
+          "observed": "438",
+          "status": "match"
+        },
+        "page": {
+          "expected": "548-560",
+          "observed": "548-560",
+          "status": "match"
+        },
+        "authors": {
+          "expected": [
+            "Efron",
+            "Tibshirani"
+          ],
+          "observed": [
+            "Efron",
+            "Tibshirani"
+          ],
+          "status": "match"
+        }
+      },
+      "observed": {
+        "title": "Improvements on Cross-Validation: The 632+ Bootstrap Method",
+        "container": "Journal of the American Statistical Association",
+        "year": "1997",
+        "volume": "92",
+        "issue": "438",
+        "page": "548-560",
+        "authors": [
+          "Efron",
+          "Tibshirani"
+        ],
+        "pdf_url": ""
+      }
+    },
+    {
+      "id": "R7",
+      "citation": "Molinaro A.M., Simon R., Pfeiffer R.M. Prediction error estimation: a comparison of resampling methods. Bioinformatics 21:3301-3307, 2005.",
+      "doi": "10.1093/bioinformatics/bti499",
+      "url": "",
+      "source": "crossref",
+      "source_url": "https://api.crossref.org/works/10.1093/bioinformatics/bti499",
+      "status": "verified",
+      "fields": {
+        "title": {
+          "expected": "Prediction error estimation: a comparison of resampling methods",
+          "observed": "Prediction error estimation: a comparison of resampling methods",
+          "status": "match"
+        },
+        "container": {
+          "expected": "Bioinformatics",
+          "observed": "Bioinformatics",
+          "status": "match"
+        },
+        "year": {
+          "expected": 2005,
+          "observed": "2005",
+          "status": "match"
+        },
+        "volume": {
+          "expected": "21",
+          "observed": "21",
+          "status": "match"
+        },
+        "issue": {
+          "expected": "15",
+          "observed": "15",
+          "status": "match"
+        },
+        "page": {
+          "expected": "3301-3307",
+          "observed": "3301-3307",
+          "status": "match"
+        },
+        "authors": {
+          "expected": [
+            "Molinaro",
+            "Simon",
+            "Pfeiffer"
+          ],
+          "observed": [
+            "Molinaro",
+            "Simon",
+            "Pfeiffer"
+          ],
+          "status": "match"
+        }
+      },
+      "observed": {
+        "title": "Prediction error estimation: a comparison of resampling methods",
+        "container": "Bioinformatics",
+        "year": "2005",
+        "volume": "21",
+        "issue": "15",
+        "page": "3301-3307",
+        "authors": [
+          "Molinaro",
+          "Simon",
+          "Pfeiffer"
+        ],
+        "pdf_url": ""
+      }
+    }
+  ]
+}

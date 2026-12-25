@@ -30,3 +30,10 @@
     claimforge forge check .
     claimforge forge stage . TOPIC_INIT
     claimforge forge status .
+
+## CITATION_VERIFY
+
+    python3 pipeline/verify_citations.py --fulltext
+
+输入 `citations.json`，输出 `docs/citation_verify.json` 与 `docs/citation_verify.auto.md`；
+退出码 0 = PASS/WARN、1 = REJECT、2 = 用法/输入错误，`--strict` 时 WARN 也返回 1。

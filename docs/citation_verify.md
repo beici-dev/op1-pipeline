@@ -22,3 +22,12 @@
 
 正文引用 7 条，其中 5 条经官网页面直接核对；2 条为二次来源核对，已在表中标注为「中」。
 没有无法追溯的引用。若要投稿，建议补核条目 6、7 的原始页面。
+
+## 自动复核（2026-12-25）
+
+`python3 pipeline/verify_citations.py --fulltext` 对 `citations.json` 的 7 条重新核对，结论 PASS
+（机器结果 `docs/citation_verify.json`，可读表 `docs/citation_verify.auto.md`）：
+
+- R1、R6、R7：用 Crossref 记录核对题名、期刊、年份、卷、期、页码、作者与 DOI；R6/R7 由此前的二次来源升级为独立书目记录核对。
+- R2–R5：抓取 JMLR 页面 `citation_*` meta 标签核对书目，并下载 `citation_pdf_url` 全文检查 `must_contain` 关键词（4/4 通过）。
+- 正文数字未逐项自动核对；R1 的全文 PDF 未自动获取（Crossref 不提供 `pdf_url`，需要 `--scihub-cmd`）。
