@@ -12,6 +12,7 @@ import hashlib
 import json
 import os
 import pathlib
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -35,12 +36,13 @@ DESCRIPTION = (
     "smoke test, and the stage plans and reviews. Version 0.1.0 is the first packaged release."
 )
 ZIP_NAME = "op1-pipeline.zip"
-ZIP_PATH = pathlib.Path(r"<local-path>")
-STATE = pathlib.Path(r"<local-path>")
+_TMP = pathlib.Path(tempfile.gettempdir())
+ZIP_PATH = pathlib.Path(os.environ.get("OP1_ZIP_PATH", ROOT / "dist" / "op1-pipeline.zip"))
+STATE = pathlib.Path(os.environ.get("OP1_ZENODO_STATE", _TMP / "zenodo_state_op1.json"))
 API = "https://zenodo.org/api"
 TODAY = "2026-12-14"
-CURL = r"curl"
-PROXY = "http://127.0.0.1:8080"
+CURL = os.environ.get("CURL") or shutil.which("curl") or "curl"
+PROXY = os.environ.get("ZENODO_PROXY", "")
 
 
 class Resp:
@@ -95,9 +97,10 @@ def _once(method: str, url: str, timeout: int, *, body=None, upload=None) -> Res
 def req(method: str, url: str, timeout: int = 60, **kw) -> Resp:
     last = Resp(0, "no attempt")
     for attempt in range(8):
-        # direct first (works when the tunnel is up), proxy second
+        # direct first; alternate with the optional proxy when one is configured
         try:
-            r = _once(method, url, timeout, **kw) if attempt % 2 == 0 else _with_proxy(
+            use_proxy = attempt % 2 == 1 and bool(PROXY)
+            r = _with_proxy(method, url, timeout, **kw) if use_proxy else _once(
                 method, url, timeout, **kw)
         except subprocess.TimeoutExpired as exc:
             r = Resp(0, f"timeout {exc}")
@@ -111,10 +114,9 @@ def req(method: str, url: str, timeout: int = 60, **kw) -> Resp:
 
 
 def _with_proxy(method: str, url: str, timeout: int, **kw) -> Resp:
-    # Same request with an explicit proxy; implemented by temporarily changing PROXY via env var.
-    global PROXY
-    saved = PROXY
     proxy = PROXY
+    if not proxy:
+        return _once(method, url, timeout, **kw)
     cfg = f'header = "Authorization: Bearer {token()}"\n'
     args = [CURL, "-sS", "--max-time", str(timeout), "--proxy", proxy, "-K", "-",
             "-w", "\n%{http_code}", "-X", method, url]

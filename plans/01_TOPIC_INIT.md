@@ -3,7 +3,7 @@
 ## 输入条件
 
 - 用户指令：只有四个字「机器学习论文」。
-- 工作目录 `<local-path>` 初始为空：无 `results/`、无草稿、无题目。
+- 工作目录初始为空：无 `results/`、无草稿、无题目。
 - 运行环境：Python + numpy/pandas/scikit-learn；TinyTeX + pandoc。
 
 结论：没有现成数据可扫，也没有现成题目。按代理规则，缺数据时不得编造实验数字；
